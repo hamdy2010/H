@@ -1,7 +1,7 @@
 html {
-    background-image: none !important;
-    background-color: #080809 !important;
-    color: #ffffff;
+    background-image: url('img.jpg');
+    background-color: #24272b;
+    color: white;
     text-align: center;
     overflow: hidden;
 }
