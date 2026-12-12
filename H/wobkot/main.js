@@ -36,18 +36,22 @@ const logger = {
 
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN v2.4b18.14 Loaded ...";
+  if (m) m.innerHTML = "تم التفعيل بنجاح";
 }
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Failed to Load! Restart Your Console ...";
+    m.innerHTML = "فشل التفعيل أعد تشغيل جهازك";
     m.style.color = "yellow";
   }
 }
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN is Already Loaded ...";
+  if (m) m.innerHTML = "جهازك مفعل  سابقا";
+}
+function hostRetry() {
+  var m = document.getElementById("msgs") || document.getElementById("msg");
+  if (m) m.innerHTML = "فشل التحميل أعد فتح المتصفح";
 }
 
 window.onerror = function (message, source, line, column, error) {
