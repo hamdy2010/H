@@ -10,15 +10,6 @@ html {
     overflow: hidden;
 }
 
-h1 {
-    text-shadow: 0.1em 0.1em 0.2em black;
-    font-size: 25px;
-    color: white;
-}
-
-a {
-    text-decoration: none;
-}
 
 body {
     position: relative;
@@ -70,27 +61,40 @@ body::before {
     opacity: 0.96;
 }
 
-#menu,
-#crypto,
-#progress,
-#tools,
-#lnx,
-#mods {
-    position: relative;
-    z-index: 1;
+#progress {
+    display: block;
 }
 
+#menu {
+    display: block;
+}
+
+#crypto {
+    display: none;
+}
+
+#tools {
+    display: none;
+}
+
+#lnx {
+    display: none;
+}
+
+#mods {
+    display: none;
+}
+
+
 h1 {
-    position: relative;
-    z-index: 1;
-    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-    font-weight: normal;
-    letter-spacing: 0;
     text-shadow: 0.1em 0.1em 0.2em black;
     font-size: 25px;
     color: white;
 }
 
+a {
+    text-decoration: none;
+}
 #msgs {
     position: relative;
     z-index: 1;
