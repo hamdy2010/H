@@ -111,60 +111,8 @@ a {
 }
 
 .btn,
-a {
-    position: relative;
-    z-index: 1;
-}
-
-hr {
-    position: relative;
-    z-index: 1;
-    width: 92%;
-    margin-left: auto;
-    margin-right: auto;
-    border: 0;
-    height: 1px;
-    background: linear-gradient(
-        to right,
-        transparent,
-        #76202f,
-        #b52b43,
-        #76202f,
-        transparent
-    );
-}
-
-#progress {
-    display: block;
-}
-
-#menu {
-    display: block;
-}
-
-#crypto {
-    display: none;
-}
-
-#tools {
-    display: none;
-}
-
-#lnx {
-    display: none;
-}
-
-#mods {
-    display: none;
-}
-
-.btn {
-    background: linear-gradient(
-        180deg,
-        #07508a 0%,
-        #003263 100%
-    );
-    color: #ffffff;
+    background-color: #003263;
+    color: white;
     width: 227px;
     height: 46px;
     padding-bottom: 5px;
@@ -174,13 +122,10 @@ hr {
     margin-bottom: 8px;
     margin-left: 5px;
     margin-right: 5px;
-    border: 1px solid #17619a;
-    border-radius: 5px;
-    box-shadow:
-        0 3px 8px rgba(0, 0, 0, 0.45),
-        inset 0 1px 0 rgba(255, 255, 255, 0.08);
-    transition: background 0.25s, border-color 0.25s;
+    border-style: none;
+    transition-duration: 0.4s;
     cursor: pointer;
+    border-radius: 4px;
 }
 
 .btn:hover {
