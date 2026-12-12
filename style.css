@@ -1,6 +1,9 @@
 html {
     background-image: none !important;
     background-color: #080809 !important;
+    color: #ffffff;
+    text-align: center;
+}
 
 body {
     position: relative;
