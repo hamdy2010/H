@@ -140,53 +140,29 @@ hr {
     display: none;
 }
 
-
-.btn-onln:hover {
+.btn {
     background: linear-gradient(
         180deg,
-        #229b22 0%,
-        #106510 100%
+        #07508a 0%,
+        #003263 100%
     );
-    border-color: #40bd40;
-    box-shadow: 0 0 12px rgba(30, 150, 30, 0.4);
-}
-
-.btn-alt {
-    background: linear-gradient(
-        180deg,
-        #a52b0b 0%,
-        #6b1905 100%
-    );
-    border-color: #bd4725;
-}
-
-.btn-alt:hover {
-    background: linear-gradient(
-        180deg,
-        #d44216 0%,
-        #8f2308 100%
-    );
-    border-color: #e56a3c;
-    box-shadow: 0 0 12px rgba(190, 55, 15, 0.4);
-}
-
-.btn-multi {
-    background: linear-gradient(
-        180deg,
-        #c17b0b 0%,
-        #805006 100%
-    );
-    border-color: #d49a2c;
-}
-
-.btn-multi:hover {
-    background: linear-gradient(
-        180deg,
-        #e09a19 0%,
-        #a96b08 100%
-    );
-    border-color: #f0b944;
-    box-shadow: 0 0 12px rgba(210, 145, 20, 0.4);
+    color: #ffffff;
+    width: 227px;
+    height: 46px;
+    padding-bottom: 5px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: 1px solid #17619a;
+    border-radius: 5px;
+    box-shadow:
+        0 3px 8px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition: background 0.25s, border-color 0.25s;
+    cursor: pointer;
 }
 
 @media (orientation: portrait) {
