@@ -56,29 +56,64 @@ body::before {
     opacity: 0.96;
 }
 
-
-#progress {
-    display: block;
-}
-
-#menu {
-    display: block;
-}
-
-#crypto {
-    display: none;
-}
-
-#tools {
-    display: none;
-}
-
-#lnx {
-    display: none;
-}
-
+#menu,
+#crypto,
+#progress,
+#tools,
+#lnx,
 #mods {
-    display: none;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    position: relative;
+    z-index: 1;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    letter-spacing: 0;
+    text-shadow: 0.1em 0.1em 0.2em black;
+    font-size: 25px;
+    color: white;
+}
+
+#msgs {
+    position: relative;
+    z-index: 1;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+#msgs.page-title {
+    font-size: 25px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn,
+a {
+    position: relative;
+    z-index: 1;
+}
+
+hr {
+    position: relative;
+    z-index: 1;
+    width: 92%;
+    margin-left: auto;
+    margin-right: auto;
+    border: 0;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #76202f,
+        #b52b43,
+        #76202f,
+        transparent
+    );
 }
 
 .btn {
