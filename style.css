@@ -45,8 +45,8 @@ body::before {
     position: fixed;
     top: 0;
     left: 0;
-    width: 110%;
-    height: 110%;
+    width: 102%;
+    height: 100%;
     z-index: 0;
     pointer-events: none;
     background-image: url("waves.svg");
