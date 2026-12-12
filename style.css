@@ -43,9 +43,9 @@ body {
 body::before {
     content: "";
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
+    top: 10;
+    left: 7;
+    width: 105%;
     height: 100%;
     z-index: 0;
     pointer-events: none;
