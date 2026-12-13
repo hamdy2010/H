@@ -49,11 +49,6 @@ function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) m.innerHTML = "جهازك مفعل  سابقا";
 }
-function hostRetry() {
-  var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "فشل التحميل أعد فتح المتصفح";
-}
-
 
 window.onerror = function (message, source, line, column, error) {
   var msg = message;
